@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CISD Demo Login</title>
+    <meta
+      name="description"
+      content="Responsive login demo with dynamic holiday themes and a dashboard preview."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body data-page="login">
+    <main class="app-shell">
+      <section class="left-panel">
+        <div class="bg-layer current"></div>
+        <div class="bg-layer next"></div>
+
+        <div class="brand-row">
+          <!-- INSERT COMPANY LOGO HERE -->
+          <img src="assets/logo.jpg" alt="Company logo" />
+          <span>CISD Demo</span>
+        </div>
+
+        <div class="holiday-controls">
+          <button type="button" data-holiday-btn="normal">Normal</button>
+          <button type="button" data-holiday-btn="newyear">New Year</button>
+          <button type="button" data-holiday-btn="salah">Salah</button>
+          <button type="button" data-holiday-btn="easter">Easter</button>
+          <button type="button" data-holiday-btn="christmas">Christmas</button>
+          <button type="button" data-holiday-btn="independence">
+            Nigeria Independence Day
+          </button>
+        </div>
+
+        <div class="holiday-overlay">
+          <p id="holidayTag">Normal Day</p>
+          <h1 id="holidayTitle">Welcome Back</h1>
+          <p id="holidaySubtitle">
+            A calm, productive day <span>made brighter</span>
+          </p>
+        </div>
+      </section>
+
+      <section class="right-panel">
+        <div class="card">
+          <h2>Sign in to your workspace</h2>
+          <p>Use the demo credentials below to explore the dashboard.</p>
+
+          <div class="login-meta">
+            <strong>Demo login:</strong> user@example.com<br />
+            <strong>Password:</strong> 1234
+          </div>
+
+          <form id="loginForm" novalidate>
+            <div class="form-group">
+              <label for="email">Email address</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="user@example.com"
+                required
+              />
+            </div>
+            <div class="form-group">
+              <label for="password">Password</label>
+              <input
+                type="password"
+                id="password"
+                name="password"
+                placeholder="Enter password"
+                required
+              />
+            </div>
+            <button class="primary-btn" type="submit">Login</button>
+            <div id="loginError" class="error-message" aria-live="polite"></div>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <div id="cookieBanner" class="cookie-banner" role="dialog" aria-live="polite">
+      <span>This site uses cookies for demo purposes.</span>
+      <button id="cookieAccept" type="button">Accept</button>
+    </div>
+
+    <script src="js/app.js"></script>
+  </body>
+</html>

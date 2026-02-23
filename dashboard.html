@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CISD Demo Dashboard</title>
+    <meta
+      name="description"
+      content="Demo dashboard with holiday-aware greeting and widgets."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body data-page="dashboard">
+    <main class="dashboard-shell">
+      <header class="dashboard-header">
+        <div>
+          <h1 id="dashboardGreeting">Welcome Back</h1>
+          <p>Here is your demo workspace overview.</p>
+        </div>
+        <button id="logoutButton" class="logout-btn" type="button">Logout</button>
+      </header>
+
+      <section class="dashboard-grid">
+        <article class="widget">
+          <h3>Daily Activity</h3>
+          <p>Track logins, approvals, and team updates in one place.</p>
+        </article>
+        <article class="widget">
+          <h3>Upcoming Tasks</h3>
+          <p>Preview upcoming milestones and prioritize today's goals.</p>
+        </article>
+        <article class="widget">
+          <h3>Notifications</h3>
+          <p>Stay aware of holiday greetings and account alerts.</p>
+        </article>
+        <article class="widget">
+          <h3>Quick Links</h3>
+          <p>Jump into reports, resources, and demo settings.</p>
+        </article>
+      </section>
+    </main>
+
+    <div id="cookieBanner" class="cookie-banner" role="dialog" aria-live="polite">
+      <span>This site uses cookies for demo purposes.</span>
+      <button id="cookieAccept" type="button">Accept</button>
+    </div>
+
+    <script src="js/app.js"></script>
+  </body>
+</html>
